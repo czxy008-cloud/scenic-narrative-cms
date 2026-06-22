@@ -1,0 +1,14 @@
+Django>=4.2,<5.0
+djangorestframework>=3.14,<4.0
+django-cors-headers>=4.2,<5.0
+django-filter>=23.2,<24.0
+Pillow>=10.0,<11.0
+pydub>=0.25.1
+moviepy>=1.0.3
+qrcode>=7.4.2
+celery>=5.3,<6.0
+redis>=5.0,<6.0
+boto3>=1.28,<2.0
+python-multipart>=0.0.6
+mysqlclient>=2.2,<3.0
+drf-yasg>=1.21,<2.0

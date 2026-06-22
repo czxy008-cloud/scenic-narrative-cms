@@ -1,0 +1,32 @@
+{
+  "name": "scenic-narrative-cms-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "景区沉浸式导览内容管理后台 - 前端",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint --ext .js,.vue src"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.4",
+    "pinia": "^2.1.6",
+    "axios": "^1.4.0",
+    "element-plus": "^2.3.14",
+    "@element-plus/icons-vue": "^2.1.0",
+    "pinia-plugin-persistedstate": "^3.2.0",
+    "vuedraggable": "^4.1.0",
+    "qrcode": "^1.5.3",
+    "dayjs": "^1.11.9",
+    "echarts": "^5.4.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "vite": "^4.4.9",
+    "sass": "^1.66.1",
+    "eslint": "^8.48.0",
+    "eslint-plugin-vue": "^9.17.0"
+  }
+}
